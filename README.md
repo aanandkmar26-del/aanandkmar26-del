@@ -12,20 +12,22 @@
   <img src="https://komarev.com/ghpvc/?username=aanandkmar26-del&label=Profile%20views&color=800020&style=flat" alt="Profile views" />
 </p>
 
+## 👋 About Me
+
 - 🔭 I'm currently working on **Aanand Designs** — logos, posters, AI promo videos, websites & AI chatbots
 - 🌱 I'm currently learning **Python, Web Development, AI Agents & UI/UX**
 - 👯 I'm looking to collaborate on **design, video editing and AI projects**
 - 💬 Ask me about **poster design, reel editing, AI videos and websites**
 - ⚡ Fun fact: **First design free — if you don't like it, you don't pay**
 
-### 🌐 Connect with me
+## 🌐 Connect With Me 📱
 <p align="left">
 <a href="https://aanand-portfolio.aanandkmar26.workers.dev" target="_blank"><img align="center" src="https://img.shields.io/badge/Portfolio-800020?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://instagram.com/aanand11814" target="_blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://wa.me/919718753442" target="_blank"><img align="center" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects 💻
 
 <p align="left">
   <a href="https://github.com/aanandkmar26-del/RepoMind">
@@ -40,7 +42,7 @@
 | 🤖 **Aanand AI Assistant** | Jarvis-style AI assistant demo with work tools for pitches, quotes and captions | [Try demo](https://muse.ai/s/aanand-ai-assistant-xrxi6rxvxvxdzxqxtxv/ilSXAEb-5kNfT2RGz5jhltvxOMsQpml02A548U28pQg) |
 | 📩 **Aanand Designs Enquiry App** | Live enquiry form with services and exact prices | [Open app](https://aanand-designs-icon.apper.so) |
 
-### 🛠️ Languages and Tools
+## 🛠️ Languages & Tools ⚙️
 <p align="left">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -52,7 +54,7 @@
 <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
 </p>
 
-### 📊 GitHub Stats
+## 📊 GitHub Stats 📈
 <p align="left">
 <img src="https://github-readme-stats.vercel.app/api?username=aanandkmar26-del&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aanandkmar26-del&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
@@ -62,15 +64,17 @@
 <img src="https://streak-stats.demolab.com/?user=aanandkmar26-del&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
-### 💼 Services
+## 💼 My Services 🎨
 | Service | Starting Price |
 |---|---|
-| Poster Design | ₹499 |
-| Logo Design | ₹999 |
-| AI Promo Video (30 sec) | ₹1,299 |
-| AI Chatbot | ₹4,499 |
-| One-Page Website | ₹9,000 |
-| Full Website | ₹14,999 |
+| 🖼️ Poster Design | ₹499 |
+| ✨ Logo Design | ₹999 |
+| 🎬 AI Promo Video (30 sec) | ₹1,299 |
+| 🤖 AI Chatbot | ₹4,499 |
+| 🌐 One-Page Website | ₹9,000 |
+| 💻 Full Website | ₹14,999 |
+
+## 📲 Order Now 🚀
 
 **Order on WhatsApp:** +91 97187 53442 · **Portfolio:** https://aanand-portfolio.aanandkmar26.workers.dev
 
