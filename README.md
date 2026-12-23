@@ -64,6 +64,13 @@
 <img src="https://streak-stats.demolab.com/?user=aanandkmar26-del&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
+## 🤝 Open to Collaborate 🚀
+
+- 🎨 **Design:** posters, logos and social media creatives for small businesses and creators
+- 🎬 **Video:** AI promo videos and retention-focused reel editing with captions and motion graphics
+- 🌐 **Web:** one-page websites and AI chatbot demos for local businesses
+- 💡 **Learning in public:** Python, web development, AI agents and UI/UX
+
 ## 💼 My Services 🎨
 | Service | Starting Price |
 |---|---|
