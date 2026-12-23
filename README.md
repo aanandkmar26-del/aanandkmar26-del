@@ -87,6 +87,19 @@
 | 🌐 One-Page Website | ₹9,000 |
 | 💻 Full Website | ₹14,999 |
 
+## 🏆 GitHub Achievements 🎖️
+
+**Earned:**
+- 🦈 **Pull Shark** — 2 merged Pull Requests
+- 🤪 **YOLO** — Merged my own PR without review
+- 🔫 **Quickdraw** — Closed an issue within 5 minutes
+
+**Goals (not earned yet):**
+- 🧠 Galaxy Brain — 2 accepted answers
+- ⭐ Starstruck — Repository gets 16 stars
+- 👥 Pair Extraordinaire — Co-author a merged PR
+- 💖 Public Sponsor — Sponsor open-source work
+
 ## 📲 Order Now 🚀
 
 **Order on WhatsApp:** +91 97187 53442 · **Portfolio:** https://aanand-portfolio.aanandkmar26.workers.dev
