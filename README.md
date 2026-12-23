@@ -71,6 +71,12 @@
 - 🌐 **Web:** one-page websites and AI chatbot demos for local businesses
 - 💡 **Learning in public:** Python, web development, AI agents and UI/UX
 
+## 🧪 Currently Exploring 🔍
+
+- 🎞️ **HyperFrames & OpenFilm** — code-driven video editing with captions and motion graphics
+- 📐 **Manim** — animated explainers and graph-based motion graphics
+- 🤖 **AI Agents** — practical automation for client work, pitches and follow-ups
+
 ## 💼 My Services 🎨
 | Service | Starting Price |
 |---|---|
