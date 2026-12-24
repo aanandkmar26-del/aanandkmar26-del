@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://aanand-portfolio.aanandkmar26.workers.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=B8860B&center=true&vCenter=true&width=640&lines=Designer+%26+AI+Video+Creator;Logos%2C+Posters+%26+AI+Promo+Videos;Websites+%26+AI+Chatbots;First+Design+FREE+-+No+Advance" alt="Typing banner" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=B8860B&center=true&vCenter=true&width=640&lines=Designer+%26+AI+Video+Creator;Logos%2C+Posters+%26+AI+Promo+Videos;Websites+%26+AI+Chatbots;Paid+Sample+Only+-+DM+for+Orders" alt="Typing banner" />
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 - 🌱 I'm currently learning **Python, Web Development, AI Agents & UI/UX**
 - 👯 I'm looking to collaborate on **design, video editing and AI projects**
 - 💬 Ask me about **poster design, reel editing, AI videos and websites**
-- ⚡ Fun fact: **First design free — if you don't like it, you don't pay**
+- ⚡ Fun fact: **Paid sample only — price confirmed before starting**
 
 ## 🌐 Connect With Me 📱
 <p align="left">
@@ -81,11 +81,10 @@
 | Service | Starting Price |
 |---|---|
 | 🖼️ Poster Design | ₹499 |
-| ✨ Logo Design | ₹999 |
-| 🎬 AI Promo Video (30 sec) | ₹1,299 |
+| ✨ Logo Design | ₹3,000 |
+| 🎬 Reel Editing | ₹700 |
 | 🤖 AI Chatbot | ₹4,499 |
-| 🌐 One-Page Website | ₹9,000 |
-| 💻 Full Website | ₹14,999 |
+| 🌐 Website | ₹12,000 |
 
 ## 🏆 GitHub Achievements 🎖️
 
